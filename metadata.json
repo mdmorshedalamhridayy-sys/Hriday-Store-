@@ -1,0 +1,6 @@
+{
+  "name": "Hriday Store",
+  "description": "A full-featured e-commerce website inspired by the rich culture of Bangladesh, featuring Jamdani, Panjabi, crafts, and interactive bKash, Nagad, and Rocket payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

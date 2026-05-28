@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-bangla-green: #006a4e;
+  --color-bangla-green-hover: #00523d;
+  --color-bangla-red: #f42a41;
+  --color-bangla-red-dark: #cc1e32;
+  --color-bangla-gold: #f9d71c;
+  --color-bangla-gold-dark: #d4b513;
+  --color-vibrant-bg: #fef9f2;
+  --color-bKash: #e2125d;
+  --color-Nagad: #f61a29;
+  --color-Rocket: #8c2d19;
+}
+
+/* Custom styles for rickshaw art motifs & traditional borders */
+.rickshaw-pattern {
+  background-image: radial-gradient(#f2a900 1px, transparent 1px), radial-gradient(#006a4e 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+}
+
+.wave-divider {
+  height: 8px;
+  background-image: repeating-linear-gradient(45deg, #f2a900, #f2a900 10px, #006a4e 10px, #006a4e 20px);
+}
+

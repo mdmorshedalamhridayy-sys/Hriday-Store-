@@ -1,0 +1,190 @@
+{
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Tangail Handloom Jamdani Saree (Royal Scarlet & Gold)",
+      "category": "Traditional Wear",
+      "description": "Authentic hand-woven Jamdani Saree from Tangail. Styled with rich red crimson and adorned with golden zari floral weaves. A masterpiece of traditional Bengali craftsmanship, perfect for festivals and weddings.",
+      "price": 8500,
+      "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.9,
+      "stock": 10,
+      "featured": true
+    },
+    {
+      "id": "prod-2",
+      "name": "Royal Emerald Panjabi with Zardozi Embroidery",
+      "category": "Traditional Wear",
+      "description": "Premium silk-cotton blend Panjabi in deep forest green. Elegantly embroidered with fine zardozi work along the collar and placket. Combines modern comfort with heritage style.",
+      "price": 4200,
+      "image": "https://images.unsplash.com/photo-1621184455862-c163dfb30e0f?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.8,
+      "stock": 18,
+      "featured": true
+    },
+    {
+      "id": "prod-3",
+      "name": "Nakshi Kantha Hand-Embroidered Wall Tapestry",
+      "category": "Handicrafts & Decor",
+      "description": "Exquisite hand-embroidered heritage quilt pattern from Jessore. Features the traditional lotus motif bordered with stories of rural Bengal represented in beautiful stitchwork.",
+      "price": 3500,
+      "image": "https://images.unsplash.com/photo-1596178060671-7a80dc8059ea?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.7,
+      "stock": 8,
+      "featured": true
+    },
+    {
+      "id": "prod-4",
+      "name": "Handcrafted Terracotta Tea Set (Bijoypur Clay)",
+      "category": "Handicrafts & Decor",
+      "description": "Artisanal clay tea set containing one teapot and six cups, handcrafted by potters in Bijoypur, Comilla. Finished with wood-firing to create an authentic organic glaze.",
+      "price": 1250,
+      "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.6,
+      "stock": 15,
+      "featured": false
+    },
+    {
+      "id": "prod-5",
+      "name": "Premium Rajshahi Silk Saree (Pure Mulberry)",
+      "category": "Silk & Fabrics",
+      "description": "Luxury pure mulberry silk Saree block-printed with traditional floral motifs. Renowned worldwide for its feather-light feel and radiant sheen.",
+      "price": 7200,
+      "image": "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=600&q=80",
+      "rating": 5,
+      "stock": 6,
+      "featured": true
+    },
+    {
+      "id": "prod-6",
+      "name": "Old Dhaka Bakarkhani & Sweet Preserves Hamper",
+      "category": "Heritage Food",
+      "description": "A delightful box of crisp, traditional Dhakai Bakarkhani paired with premium honey, home-style mango pickle (Achar), and solid milk sweets like Sandesh.",
+      "price": 950,
+      "image": "https://images.unsplash.com/photo-1589135304605-707142e7943e?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.5,
+      "stock": 40,
+      "featured": false
+    },
+    {
+      "id": "prod-7",
+      "name": "Rickshaw Art Hand-Painted Aluminum Teapot",
+      "category": "Handicrafts & Decor",
+      "description": "Add a blast of Bangladeshi color to your table with this decorative teapot, lovingly hand-painted by professional Rickshaw artists in Dhaka. Features a majestic peacock and floral patterns.",
+      "price": 1800,
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.9,
+      "stock": 10,
+      "featured": true
+    },
+    {
+      "id": "prod-8",
+      "name": "Sunderbans Pure Organic Honey (Garan Flower)",
+      "category": "Heritage Food",
+      "description": "100% natural, raw honey ethically sourced from the Garan tree forests of the Sunderbans. High in antioxidants and rich with a unique woody floral flavor profile.",
+      "price": 1400,
+      "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=600&q=80",
+      "rating": 4.8,
+      "stock": 25,
+      "featured": false
+    }
+  ],
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Morshed Alam Hriday",
+      "email": "mdmorshedalamhridayy@gmail.com",
+      "role": "admin",
+      "phone": "+8801700000000",
+      "address": "Dhanmondi, Dhaka, Bangladesh",
+      "passwordHash": "db_will_automatically_heal_this_hash_on_startup",
+      "createdAt": "2026-05-28T00:00:00.000Z"
+    },
+    {
+      "id": "user-cust1",
+      "name": "Anika Rahman",
+      "email": "customer@hridaystore.com",
+      "role": "customer",
+      "phone": "+8801811111111",
+      "address": "Banani, Dhaka, Bangladesh",
+      "passwordHash": "b041c0aeb35bb0fa4aa668ca5a920b590196fdaf9a00eb852c9b7f4d123cc6d6",
+      "createdAt": "2026-05-28T00:10:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "order-101",
+      "userId": "user-cust1",
+      "userName": "Anika Rahman",
+      "items": [
+        {
+          "productId": "prod-2",
+          "name": "Royal Emerald Panjabi with Zardozi Embroidery",
+          "price": 4200,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1621184455862-c163dfb30e0f?auto=format&fit=crop&w=600&q=80"
+        },
+        {
+          "productId": "prod-7",
+          "name": "Rickshaw Art Hand-Painted Aluminum Teapot",
+          "price": 1800,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80"
+        }
+      ],
+      "totalAmount": 6000,
+      "paymentMethod": "bKash",
+      "paymentStatus": "Paid",
+      "shipmentStatus": "Processing",
+      "address": "House 12, Road 4, Banani, Dhaka, Bangladesh",
+      "phone": "+8801811111111",
+      "transactionId": "BKX492A7D1",
+      "createdAt": "2026-05-27T14:30:00.000Z"
+    },
+    {
+      "id": "order-102",
+      "userId": "user-cust1",
+      "userName": "Anika Rahman",
+      "items": [
+        {
+          "productId": "prod-4",
+          "name": "Handcrafted Terracotta Tea Set (Bijoypur Clay)",
+          "price": 1250,
+          "quantity": 2,
+          "image": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=600&q=80"
+        }
+      ],
+      "totalAmount": 2500,
+      "paymentMethod": "Nagad",
+      "paymentStatus": "Paid",
+      "shipmentStatus": "Delivered",
+      "address": "House 12, Road 4, Banani, Dhaka, Bangladesh",
+      "phone": "+8801811111111",
+      "transactionId": "NGD8812FF2",
+      "createdAt": "2026-05-26T09:15:00.000Z"
+    },
+    {
+      "id": "order-103",
+      "userId": "user-cust1",
+      "userName": "Anika Rahman",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Tangail Handloom Jamdani Saree (Royal Scarlet & Gold)",
+          "price": 8500,
+          "quantity": 2,
+          "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&q=80",
+          "stock": 12
+        }
+      ],
+      "totalAmount": 17000,
+      "paymentMethod": "bKash",
+      "paymentStatus": "Paid",
+      "shipmentStatus": "Pending",
+      "address": "Hjnavvvdjwjjssbbs, Division: Dhaka (ঢাকা), Bangladesh",
+      "phone": "01607879297",
+      "transactionId": "BKXX6QJJW7",
+      "createdAt": "2026-05-28T01:44:55.376Z"
+    }
+  ]
+}
